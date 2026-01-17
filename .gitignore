@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+venv/
+env/
+.venv/
+*/venv/
+*/env/
+*/.venv/
+
+# IDEs and editors
+.vscode/         # Ignore VS Code specific settings
+.idea/           # Ignore JetBrains IDE settings
+*.sublime-project
+*.sublime-workspace
+
+# OS generated files
+.DS_Store        # macOS
+Thumbs.db        # Windows
+
+# Build artifacts and caches
+dist/
+build/
+*.egg-info/
+.cache/
+.mypy_cache/     # Mypy cache
+.pytest_cache/   # Pytest cache
+.coverage        # Coverage reports
+htmlcov/         # Coverage HTML reports
+
+# Environment variables file (if you use a .env file locally)
+.env
+
+# Render specific files (if any are generated during build/config)
+.render/
+
